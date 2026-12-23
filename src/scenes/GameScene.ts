@@ -81,3 +81,4 @@ export class GameScene extends Phaser.Scene {
   }
   private expose(): void { (window as unknown as Record<string, unknown>).__TWO_KEYS__ = { state: this.state, score: this.score, level: this.level }; }
 }
+
